@@ -1,20 +1,20 @@
 {
-  "name": "confocal",
-  "package": "confocal",
-  "version": "1.0.0",
-  "title": "مكتبة confocal — مكتبة confocal للغة APL للغة APL",
-  "description": "مكتبة confocal للغة APL. كلمات عربية للغة APL تلف حزمة confocal.",
-  "entry": "confocal_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "confocal"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "confocal"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-confocal"
+ "name": "confocal",
+ "package": "confocal",
+ "version": "1.0.0",
+ "title": "مكتبة confocal للغة APL",
+ "description": "مكتبة confocal للغة APL. كلمات عربية للغة APL تلف حزمة confocal.",
+ "entry": "confocal_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "confocal"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "confocal"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-confocal"
 }
